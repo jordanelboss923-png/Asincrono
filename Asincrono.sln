@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Asincrono", "Asincrono\Asincrono.csproj", "{DE7C0D95-567D-42C5-8425-FE7D090E3F5B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsincronaTaskMayorMenor", "AsincronaTaskMayorMenor\AsincronaTaskMayorMenor.csproj", "{73AB7127-6DE6-4902-A4E0-1E4FD2A81002}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE7C0D95-567D-42C5-8425-FE7D090E3F5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE7C0D95-567D-42C5-8425-FE7D090E3F5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE7C0D95-567D-42C5-8425-FE7D090E3F5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE7C0D95-567D-42C5-8425-FE7D090E3F5B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73AB7127-6DE6-4902-A4E0-1E4FD2A81002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73AB7127-6DE6-4902-A4E0-1E4FD2A81002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73AB7127-6DE6-4902-A4E0-1E4FD2A81002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73AB7127-6DE6-4902-A4E0-1E4FD2A81002}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {609A86C4-E935-4543-AA45-D142BC32783E}
+	EndGlobalSection
+EndGlobal
